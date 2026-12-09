@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyward Flappy Bird — Jyra Dane J. Montiza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <div class="top-bar">
+      <a class="back-link" href="../My_cv/index.html">← Back to CV &amp; Portfolio</a>
+      <span class="module-badge">Canvas Arcade v2.0</span>
+    </div>
+
+    <section class="arcade-card">
+      <header class="arcade-header">
+        <div>
+          <span class="eyebrow">Jyra.dev Interactive</span>
+          <h1>Skyward Flappy Bird</h1>
+          <p class="hint">Tap, Click, or press <kbd>Space</kbd> / <kbd>↑</kbd> to soar through the gates.</p>
+        </div>
+
+        <div class="hud-group">
+          <div class="hud-pill">Score <strong id="score-val">0</strong></div>
+          <div class="hud-pill">Best <strong id="best-val">0</strong></div>
+          <button id="sky-btn" class="tool-btn" type="button" title="Switch Day/Night Sky">🌙 Night</button>
+          <button id="sfx-btn" class="tool-btn" type="button" title="Toggle Sound">🔊 On</button>
+        </div>
+      </header>
+
+      <div class="skin-bar" role="group" aria-label="Choose Bird Skin">
+        <span class="skin-label">Bird Skin:</span>
+        <button class="skin-btn active" data-skin="gold" type="button">🟡 Gold Finch</button>
+        <button class="skin-btn" data-skin="blue" type="button">🔵 Azure Jay</button>
+        <button class="skin-btn" data-skin="emerald" type="button">🟢 Emerald Wing</button>
+      </div>
+
+      <div class="canvas-stage">
+        <canvas id="bird-canvas" width="600" height="400"></canvas>
+
+        <div id="overlay-screen" class="overlay-screen">
+          <span id="medal-tag" class="medal-tag hidden">🏆 NEW RECORD</span>
+          <h2 id="overlay-title">Ready for Takeoff?</h2>
+          <p id="overlay-desc">Thread the needle between the pillars. Speed increases every 5 points!</p>
+          <button id="play-btn" class="play-btn" type="button">Launch Bird</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
